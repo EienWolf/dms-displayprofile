@@ -2,6 +2,8 @@
 
 A [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) plugin for Hyprland that lets you quickly switch between saved display profiles through a keyboard-driven modal.
 
+![Display Profile modal showing Default, Full, Work and Play profiles](screenshot.png)
+
 ## Features
 
 - Lists all display profiles defined in your Hyprland config
